@@ -1,0 +1,11 @@
+{
+  "versi": "3.7",
+  "dirilis": "2026-08-25",
+  "catatan": [
+    "Bot Telegram untuk mencatat lewat chat",
+    "Cadangan dan pemulihan seluruh data",
+    "Grafik tren saldo di beranda"
+  ],
+  "berkas": ["Bot.gs", "Cadangan.gs", "Blueprint.html"],
+  "url_panduan": "https://github.com/Elveryn/wealthapp-update"
+}
